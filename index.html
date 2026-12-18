@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#6b3f24">
+  <meta name="description" content="Order fresh cakes, bread, cookies and more from JONAKI BAKERY in Bordoloni and Gogamukh.">
+  <title>JONAKI FOOD DELIVERY</title>
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="icon" href="icons/icon-192.png">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header class="topbar">
+  <div class="brand-mark">J</div>
+  <div><div class="brand">JONAKI <span>FOOD DELIVERY</span></div><div class="tagline">Fresh Bakery. Delivered to Your Door.</div></div>
+  <button id="installBtn" class="install hidden">Install</button>
+</header>
+<main>
+  <section class="hero">
+    <div class="eyebrow">BORDOLONI • GOGAMUKH</div>
+    <h1>Freshly baked,<br><em>made with care.</em></h1>
+    <p>Order cakes, bread, cookies and bakery favourites from JONAKI BAKERY.</p>
+    <a class="primary-link" href="#products">Explore menu <span>↓</span></a>
+  </section>
+
+  <section class="notice">
+    <strong>How delivery works</strong>
+    <span>Delivery charge: ₹20–₹40 depending on distance. We confirm the final charge before preparing your order.</span>
+  </section>
+
+  <section id="products" class="section">
+    <div class="section-head"><div><div class="eyebrow">OUR MENU</div><h2>Choose your favourites</h2></div><div class="cart-pill">Cart <b id="cartCount">0</b></div></div>
+    <div id="productGrid" class="product-grid"></div>
+  </section>
+
+  <section class="checkout section" id="checkout">
+    <div class="eyebrow">YOUR ORDER</div><h2>Checkout</h2>
+    <div class="checkout-layout">
+      <div class="form-card">
+        <div id="cartItems" class="cart-items"><p class="muted">Your cart is empty. Add something delicious!</p></div>
+        <form id="orderForm">
+          <label>Full name<input name="name" required placeholder="Your name"></label>
+          <label>Mobile number<input name="phone" required inputmode="tel" pattern="[0-9+ ]{10,15}" placeholder="10-digit mobile number"></label>
+          <label>Delivery area
+            <select name="area" required><option value="">Choose area</option><option>Bordoloni</option><option>Gogamukh</option><option>Nearby area (confirm with bakery)</option></select>
+          </label>
+          <label>Full delivery address<textarea name="address" rows="3" required placeholder="Village / locality, landmark"></textarea></label>
+          <label>Order notes <textarea name="notes" rows="2" placeholder="Cake message, preferred delivery time, etc."></textarea></label>
+          <div class="totals"><div><span>Products subtotal</span><b id="subtotal">₹0</b></div><div><span>Delivery</span><b>₹20–₹40*</b></div><small>*Final delivery fee depends on distance and will be confirmed by JONAKI BAKERY.</small></div>
+          <button class="submit" type="submit">Continue to UPI payment</button>
+          <p class="fineprint">UPI only. Do not pay until the bakery confirms product availability, total amount and its UPI payment details.</p>
+        </form>
+      </div>
+      <aside class="contact-card"><div class="contact-icon">✦</div><h3>Need help?</h3><p>Call or WhatsApp JONAKI BAKERY for product availability and delivery confirmation.</p><a id="contactLink" class="outline-link" href="https://wa.me/918638308406" target="_blank" rel="noopener">WhatsApp 8638308406</a><p class="muted tiny">Serving Bordoloni and Gogamukh, Dhemaji, Assam.</p></aside>
+    </div>
+  </section>
+</main>
+<footer><div class="brand">JONAKI <span>FOOD DELIVERY</span></div><p>Powered by JONAKI BAKERY • Bordoloni, Dhemaji, Assam</p><p>© <span id="year"></span> JONAKI BAKERY</p></footer>
+<div id="toast" role="status" class="toast" aria-live="polite"></div>
+<script src="config.js"></script><script src="products.js"></script><script src="app.js"></script>
+</body></html>
