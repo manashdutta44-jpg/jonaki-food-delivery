@@ -5,7 +5,7 @@ window.JONAKI_CONFIG = {
   businessName: "JONAKI BAKERY",
   contactPhone: "8638308406",
   whatsappNumber: "918638308406",
-  upiId: "", // REQUIRED: enter your own verified UPI ID, e.g. "yourname@upi"
+  upiId: "", // "kashmiree1992@oksbi
   currency: "INR",
   deliveryMin: 20,
   deliveryMax: 40,
